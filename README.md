@@ -37,3 +37,16 @@ docs/
     ├── business_process_diagram.pdf
     └── business_process_explanation.pdf
 ```
+
+# Phase II – Data Sourcing and Normalization
+
+Dataset:
+https://www.kaggle.com/datasets/adityakadiwal/water-potability
+
+Files:
+
+- data/dataset_card.md
+- docs/design/normalization.md
+- docs/design/data_dictionary.md
+- docs/design/erd.png
+
