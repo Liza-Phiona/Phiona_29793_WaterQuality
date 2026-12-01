@@ -50,3 +50,55 @@ Files:
 - docs/design/data_dictionary.md
 - docs/design/erd.png
 
+# Phase III - Oracle Database Creation
+
+
+Oracle Environment:
+
+- Oracle Database 21c XE
+- SQL Developer
+
+Completed Deliverables:
+
+- Pluggable Database Creation
+- Administrative User Creation
+- Tablespace Configuration
+- Archive Log Verification
+- Database Verification
+
+Files:
+
+- database/setup/01_create_pdb.sql
+- database/setup/02_create_user.sql
+- database/setup/03_tablespaces.sql
+- database/setup/04_archive_log.sql
+- database/setup/05_verify.sql
+
+Screenshots:
+
+- pdb_creation.png
+- show_pdbs.png
+- admin_connected.png
+- tablespaces.png
+- user_tablespaces.png
+- archive_log.png
+
+
+---
+
+# Main Database Entities
+
+- WATER_SOURCE
+- WATER_SAMPLE
+- PARAMETER
+- WATER_TEST_RESULT
+- WATER_ASSESSMENT
+- RISK_CATEGORY
+- CONTAMINATION_ALERT
+- USER_ACCOUNT
+- AUDIT_LOG
+
+---
+
+
+
