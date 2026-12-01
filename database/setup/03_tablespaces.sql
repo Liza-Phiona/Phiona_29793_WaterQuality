@@ -1,5 +1,11 @@
-CREATE TABLESPACE water_data...
+CREATE TABLESPACE water_data
+DATAFILE 'water_data01.dbf'
+SIZE 100M;
 
-CREATE TABLESPACE water_idx...
+CREATE TABLESPACE water_idx
+DATAFILE 'water_idx01.dbf'
+SIZE 50M;
 
-CREATE TEMPORARY TABLESPACE water_temp...
+CREATE TEMPORARY TABLESPACE water_temp
+TEMPFILE 'water_temp01.dbf'
+SIZE 50M;
