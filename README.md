@@ -100,5 +100,32 @@ Screenshots:
 
 ---
 
+# Phase IV - Tables, Data Loading and Validation
+
+
+Completed Deliverables:
+
+- Oracle Table Creation
+- Primary Keys
+- Foreign Keys
+- Check Constraints
+- Indexes
+- Views
+- Staging Table
+- Data Loading
+- Constraint Validation
+- Referential Action Testing
+
+Files:
+
+database/ddl/
+database/dml/
+database/tests/
+
+Screenshots:
+
+screenshots/
+
+
 
 
