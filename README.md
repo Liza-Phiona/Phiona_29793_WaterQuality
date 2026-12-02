@@ -127,5 +127,20 @@ Screenshots:
 screenshots/
 
 
+# Phase V - PL/SQL Development
+
+
+Completed Deliverables:
+
+- Procedures
+- Functions
+- Package
+- Explicit Cursor
+- BULK COLLECT
+- Window Functions
+- Transaction Control
+- Exception Handling
+- Compilation Validation
+
 
 
