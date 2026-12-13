@@ -83,20 +83,15 @@ Smart-Water-Quality-Risk-Assessment/
 │   └── dataset_card.md
 │
 └── docs/
-    ├── research/
-    │   └── research_log.md
     │
     ├── proposal/
     │   └── Water_Quality_Project_Proposal.docx
     │
     ├── presentation/
-    │   └── Phase_0_Project_Presentation.pptx
+    │   └── wed_29793_Phiona_WaterQuality_Presentation.pptx
     │
     ├── business_process/
     │   ├── business_process_explanation.docx
-    │   ├── business_process_diagram.pdf
-    │   ├── diagram_link.txt
-    │   └── drawio_diagram_build_guide.md
     │
     └── design/
         ├── normalization.md
